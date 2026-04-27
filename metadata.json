@@ -1,0 +1,6 @@
+{
+  "name": "Org-Chart Visualizer",
+  "description": "組織圖產生器，包含搜尋功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
